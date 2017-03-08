@@ -118,7 +118,9 @@ There are multiple working tags/branches that contain various features.
 
 # Activator publish
 
-At the [activator][4] enter the following url for a tag/branch: `https://github.com/raisercostin/play-silhouette-slick-seed#play-2.4--multiproject--silhouette-3.0--slick-2.0`
+At the [activator][4] enter the following url for a tag/branch: 
+- `https://github.com/raisercostin/play-silhouette-slick-seed#play-2.4--multiproject--silhouette-3.0--slick-2.0`
+- `https://github.com/raisercostin/play-silhouette-slick-seed#play-2.5--multiproject--silhouette-4.0--slick-3.1`
 
 [1]:#
 [2]:http://www.lightbend.com/activator/template/play-2.4--multimodule--silhouette-3.0--slick-2.0--seed
