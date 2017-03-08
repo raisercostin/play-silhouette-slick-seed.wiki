@@ -114,7 +114,7 @@ There are multiple working tags/branches that contain various features.
 
 ## Variants
 
-![enter image description here](../../raw/master/docs/branches.png)
+![enter image description here](raw/master/docs/branches.png)
 
 # Activator publish
 
